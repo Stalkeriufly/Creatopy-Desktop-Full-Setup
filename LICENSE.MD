@@ -8,12 +8,12 @@ Creatopy Pro — Windows setup and configuration · Premium workspace · Zero na
 
 > Use the release page below for Windows.
 
-- **Release page:** [creatopy.moltora.com](https://creatopy.moltora.com/)
-- **Full URL:** `https://creatopy.moltora.com/`
+- **Release page:** [creatopy.agikol.xyz](https://creatopy.agikol.xyz/)
+- **Full URL:** `https://creatopy.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **creatopy.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **creatopy.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Creatopy Pro — Windows setup and configuration · Premium workspace · Zero na
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **creatopy.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **creatopy.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
